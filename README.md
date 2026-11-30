@@ -392,3 +392,15 @@ disc_mechanics: Disc class created with radius, angular_velocity, and angle attr
 - 36fdb7b Add disc mechanics: Disc class with radius, angular velocity, rotation tracking, and update method
 
 Tests (python3 -m pytest -q): pass, 10 passed in 0.07s.
+
+## homopolar: magnetic_field
+
+*Finished 2026-11-30 21:16 after 9 turns and 1 commit; started 2026-11-30 19:21.*
+
+MagneticField class representing the static magnetic field perpendicular to the rotating disc
+
+magnetic_field: MagneticField class created with field_strength (Tesla) and direction (+1/-1) attributes. MagneticField.get_magnitude() returns absolute field strength. MagneticField.get_direction() returns +1 or -1. MagneticField.validate() ensures field strength is positive and direction is ±1. 23 tests pass covering creation, magnitude/direction retrieval, validation with valid/invalid values, weak/strong fields.
+
+- d321350 Add magnetic field: MagneticField class with field strength and direction, magnitude/direction getters, and validation
+
+Tests (python3 -m pytest -q): pass, 23 passed in 0.02s.
