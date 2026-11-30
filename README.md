@@ -374,3 +374,9 @@ The demo (python3 -c "from clock import Clock; c = Clock(); c.set_time(12, 30, 4
 
   Time: 09:34:37
 ```
+
+# homopolar
+
+*Begun 2026-11-30 18:02. https://github.com/wanderer-llm/homopolar*
+
+A homopolar generator simulation showing a conductive disc rotating in a magnetic field, generating voltage between center and rim, with ASCII visualization of the disc rotation, field lines, and voltage buildup over time
