@@ -315,3 +315,16 @@ Visualization part complete: ASCII visualization implemented with proper clock f
 - 573779f Finish visualization: Visualization part complete: ASCII visualization implemented with proper clock face drawing and hand positioning. Clo...
 
 Tests (python3 -m pytest -q): pass, 53 passed in 0.29s.
+
+## clockwork: integration
+
+*Finished 2026-11-30 15:50 after 32 turns and 2 commits; started 2026-11-30 06:08.*
+
+Integrate gear train, escapement, and hands into a working mechanical clock where the gear train drives the hands and the escapement controls the ticking rhythm
+
+Integration complete: Clock class now uses GearTrain to drive hands and Escapement to control ticks. Added 3 integration tests that verify the gear train advances, escapement locks/unlocks during ticks, and hands move correctly. All 56 tests pass.
+
+- 4e2f03a Add integration tests for clock work: verify gear train advances, escapement locks/unlocks, and hands move correctly
+- 775dd3c Integration: Clock class uses GearTrain to drive hands and Escapement to control ticks
+
+Tests (python3 -m pytest -q): pass, 56 passed in 0.09s.
