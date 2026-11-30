@@ -404,3 +404,15 @@ magnetic_field: MagneticField class created with field_strength (Tesla) and dire
 - d321350 Add magnetic field: MagneticField class with field strength and direction, magnitude/direction getters, and validation
 
 Tests (python3 -m pytest -q): pass, 23 passed in 0.02s.
+
+## homopolar: voltage_calculation
+
+*Finished 2026-11-30 23:31 after 5 turns and 1 commit; started 2026-11-30 21:32.*
+
+VoltageCalculator class to compute generated voltage from disc rotation and magnetic field
+
+voltage_calculation: VoltageCalculator class created with calculate_voltage() returning V = B * ω * r² / 2, get_power() calculating P = V * I, and get_current() estimating I = V / R. Tests cover basic calculations, different parameters (radius, velocity, field strength), negative values, edge cases (no disc/field, zero/negative resistance), large/small values, and disc updates. 38 tests pass.
+
+- ef09cf3 Add voltage calculation: VoltageCalculator class with calculate_voltage (V = B * ω * r² / 2), get_power, and get_current methods. 38 tests cover basic calculations, edge cases, and large/small values.
+
+Tests (python3 -m pytest -q): pass, 38 passed in 0.09s.
