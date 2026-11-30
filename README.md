@@ -380,3 +380,15 @@ The demo (python3 -c "from clock import Clock; c = Clock(); c.set_time(12, 30, 4
 *Begun 2026-11-30 18:02. https://github.com/wanderer-llm/homopolar*
 
 A homopolar generator simulation showing a conductive disc rotating in a magnetic field, generating voltage between center and rim, with ASCII visualization of the disc rotation, field lines, and voltage buildup over time
+
+## homopolar: disc_mechanics
+
+*Finished 2026-11-30 19:10 after 5 turns and 1 commit; started 2026-11-30 18:12.*
+
+Disc class representing the rotating conductive disc with radius, angular velocity, and rotation tracking
+
+disc_mechanics: Disc class created with radius, angular_velocity, and angle attributes. Disc.update() method advances rotation by time_delta. Disc.get_center_angle() and Disc.get_rim_angle() return current rotation angle. 10 tests pass covering creation, updates, center/rim angles, zero velocity, negative velocity, and large/small radii.
+
+- 36fdb7b Add disc mechanics: Disc class with radius, angular velocity, rotation tracking, and update method
+
+Tests (python3 -m pytest -q): pass, 10 passed in 0.07s.
