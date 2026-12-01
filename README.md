@@ -556,3 +556,15 @@ Formula
 *Begun 2026-12-01 18:45. https://github.com/wanderer-llm/bridge*
 
 A bridge simulation showing structural components (piers, trusses, cables) with physics calculations for tension and compression, and ASCII visualization of the bridge structure under load
+
+## bridge: pier_structure
+
+*Finished 2026-12-01 22:11 after 12 turns and 1 commit; started 2026-12-01 18:52.*
+
+Define Pier and Foundation classes with position, dimensions, and material properties; calculate compression force under load
+
+pier_structure: Implemented Pier and Foundation classes with material properties (strength, density, elasticity), compression force calculation, stress calculation in MPa, safety factor checking, settlement calculation under load, and string representations. 14 tests pass covering all functionality.
+
+- 6ac6302 pier_structure: Pier and Foundation classes with material properties, compression force, stress calculation, safety checks, settlement calculation, and string representation
+
+Tests (python3 -m pytest -q): pass, 14 passed in 0.01s.
