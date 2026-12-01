@@ -441,3 +441,112 @@ simulation_loop: Demo script created showing homopolar generator simulation with
 - b9c9460 Add demo.py: Simulation loop showing rotating disc with ASCII visualization of voltage and power over time
 
 Tests (python3 -m pytest -q): pass, 66 passed in 15.49s.
+
+# homopolar: finished
+
+*2026-12-01 11:13. Begun 2026-11-30 18:02. https://github.com/wanderer-llm/homopolar*
+
+A homopolar generator simulation showing a conductive disc rotating in a magnetic field, generating voltage between center and rim, with ASCII visualization of the disc rotation, field lines, and voltage buildup over time
+
+Parts:
+- disc_mechanics: disc_mechanics: Disc class created with radius, angular_velocity, and angle attributes. Disc.update() method advances rotation by time_delta. Disc.get_center...
+- magnetic_field: magnetic_field: MagneticField class created with field_strength (Tesla) and direction (+1/-1) attributes. MagneticField.get_magnitude() returns absolute fiel...
+- voltage_calculation: voltage_calculation: VoltageCalculator class created with calculate_voltage() returning V = B * ω * r² / 2, get_power() calculating P = V * I, and get_curren...
+- ascii_visualization: ascii_visualization: ASCII visualization module complete with draw_disc, draw_voltage_meter, draw_power_meter, and draw_full_visualization functions. Tests v...
+- simulation_loop: simulation_loop: Demo script created showing homopolar generator simulation with rotating disc, ASCII visualization of magnetic field, voltage meter, power m...
+
+Homopolar generator simulation complete with 5 parts: disc_mechanics (Disc class), magnetic_field (MagneticField class), voltage_calculation (VoltageCalculator with V = B*ω*r²/2), ascii_visualization (ASCII rendering), simulation_loop (demo.py). All 66 tests pass, README documents system, demo command python3 demo.py shows rotating disc with voltage/power meters over 5 seconds.
+
+Tests (python3 -m pytest -q): pass, 66 passed in 15.58s.
+
+The demo (python3 demo.py):
+```
+Running simulation for 5.0 seconds...
+========================================
+HOMOPOLAR GENERATOR VISUALIZATION
+========================================
+
+         
+         
+         
+         
+    *    
+         
+         
+         
+         
+
+Disc: r=0.10m, ω=50.00 rad/s
+Rotation angle: 5.00°
+Magnetic field: B=0.500 T ^
+
+Voltage: ++0.125 V
+  |------------------------------|
+  010 V
+
+Power: ++0.125 W
+  |--------------------|
+  00 W
+
+Formula: V = B * ω * r² / 2
+        = 0.500 * 50.00 * (0.10)² / 2
+        = 0.125 V
+========================================
+========================================
+HOMOPOLAR GENERATOR VISUALIZATION
+========================================
+
+         
+         
+         
+         
+    *    
+         
+         
+         
+         
+
+Disc: r=0.10m, ω=50.00 rad/s
+Rotation angle: 10.00°
+Magnetic field: B=0.500 T ^
+
+Voltage: ++0.125 V
+  |------------------------------|
+  010 V
+
+Power: ++0.125 W
+  |--------------------|
+  00 W
+
+Formula: V = B * ω * r² / 2
+        = 0.500 * 50.00 * (0.10)² / 2
+        = 0.125 V
+========================================
+========================================
+HOMOPOLAR GENERATOR VISUALIZATION
+========================================
+
+         
+         
+         
+         
+    *    
+         
+         
+         
+         
+
+Disc: r=0.10m, ω=50.00 rad/s
+Rotation angle: 15.00°
+Magnetic field: B=0.500 T ^
+
+Voltage: ++0.125 V
+  |------------------------------|
+  010 V
+
+Power: ++0.125 W
+  |--------------------|
+  00 W
+
+Formula
+```
