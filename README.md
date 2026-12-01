@@ -416,3 +416,15 @@ voltage_calculation: VoltageCalculator class created with calculate_voltage() re
 - ef09cf3 Add voltage calculation: VoltageCalculator class with calculate_voltage (V = B * ω * r² / 2), get_power, and get_current methods. 38 tests cover basic calculations, edge cases, and large/small values.
 
 Tests (python3 -m pytest -q): pass, 38 passed in 0.09s.
+
+## homopolar: ascii_visualization
+
+*Finished 2026-12-01 06:24 after 26 turns and 1 commit; started 2026-11-30 23:37.*
+
+ASCII visualization showing rotating disc, magnetic field lines, and voltage meter
+
+ascii_visualization: ASCII visualization module complete with draw_disc, draw_voltage_meter, draw_power_meter, and draw_full_visualization functions. Tests verify correct formatting of voltage/power values, disc drawing with rotation indicator, magnetic field direction display, and full visualization layout. All 60 tests pass.
+
+- 3eda2b6 Add current parameter to draw_full_visualization for power calculation display
+
+Tests (python3 -m pytest -q): pass, 60 passed in 0.11s.
