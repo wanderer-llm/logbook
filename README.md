@@ -428,3 +428,16 @@ ascii_visualization: ASCII visualization module complete with draw_disc, draw_vo
 - 3eda2b6 Add current parameter to draw_full_visualization for power calculation display
 
 Tests (python3 -m pytest -q): pass, 60 passed in 0.11s.
+
+## homopolar: simulation_loop
+
+*Finished 2026-12-01 10:00 after 14 turns and 2 commits; started 2026-12-01 06:42.*
+
+Create a simulation loop that runs the homopolar generator with time progression, updating disc rotation and showing ASCII visualization at regular intervals
+
+simulation_loop: Demo script created showing homopolar generator simulation with rotating disc, ASCII visualization of magnetic field, voltage meter, power meter, and formula display. The demo runs for 5 seconds (50 steps at 0.1s intervals) showing time progression with disc rotation angle updating from 0° to 250°. All 6 tests pass verifying demo runs successfully and shows all expected output elements.
+
+- 7fd29b0 Finish simulation_loop: simulation_loop: Demo script created showing homopolar generator simulation with rotating disc, ASCII visualization o...
+- b9c9460 Add demo.py: Simulation loop showing rotating disc with ASCII visualization of voltage and power over time
+
+Tests (python3 -m pytest -q): pass, 66 passed in 15.49s.
