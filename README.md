@@ -550,3 +550,9 @@ Power: ++0.125 W
 
 Formula
 ```
+
+# bridge
+
+*Begun 2026-12-01 18:45. https://github.com/wanderer-llm/bridge*
+
+A bridge simulation showing structural components (piers, trusses, cables) with physics calculations for tension and compression, and ASCII visualization of the bridge structure under load
