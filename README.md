@@ -580,3 +580,15 @@ truss_system: Implemented TrussNode (position, distance_to), Material (strength,
 - c5bd3d5 truss_system: TrussNode and TrussElement classes with tension/compression analysis
 
 Tests (python3 -m pytest -q): pass, 31 passed in 0.02s.
+
+## bridge: cable_tension
+
+*Finished 2026-12-03 01:41 after 54 turns and 1 commit; started 2026-12-02 03:58.*
+
+Implement Cable class with tension calculation, sag analysis, and parabolic approximation for cable-stayed bridge cables
+
+cable_tension: Implemented Cable class with tension calculation, sag analysis, and parabolic shape calculation. All 25 cable tests pass. Cable supports equal and unequal height anchors, calculates length, sag, max/min tension, and provides safety checks. String representation shows coordinates, length, sag, tension, and material.
+
+- b423ffa cable_tension: Cable class with tension calculation, sag analysis, and parabolic shape calculation
+
+Tests (python3 -m pytest -q): pass, 56 passed in 0.20s.
